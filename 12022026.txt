@@ -1,0 +1,44 @@
+strategy
+
+adapter
+
+convncion de dependencia
+
+arquitectura en capas
+base de datos
+capa de persistencia
+capa de logica de negocio
+capa de presentacion
+Todas las capas son cerradas
+
+Los monolitos es una arquitectur de software donde solo se tiene varias capas que se utilizan en una sola aplicacion 
+Interfaz grafica
+Logica de negocio
+Persistencia
+faciles de desarrollar y mantener ya ue se tiene en un solo lugar y no es necesario depender de otros sercivios
+
+Los micro servicios no est en un solo lugar si no que esta en servicios autonomos mas pequeños y cada micro servicio tiene su propio modelado, su propia base y su propio codigo 
+Mas agil y una division de tareas mas sencillas
+Si no funciona bien la aplicaion vamos al microservicio dañado sin poner en riesgo lo demas de la aplicacion
+Pueden ser muy complejos y puede haber fallos de comunicacion y requiere mas infra estructiura y a mayor infra estructura mayor costo
+
+No hay ninguma opv¿cion mejor la mejor opcion dependeria de la aplicacion que hars si es una aplicacion pequeña sin agregar nada usa un monolito y si tu aplicacion crecera una microservicios
+
+Capa de datos
+capa de logica
+capa de presentacion
+
+un servicio es una pieza de software que esta sujeta y directa a una sola tarea 
+Servicios web (HTTP)
+Servicio web, back end, end points
+
+Controller donde se dan las acciones(Endpoint)
+Validator donde se analizan las peticiones 
+Microservicio donde est la informacion
+
+Cumplir una sola funcion del microservicio
+Ser autonomos
+Estar aislados
+Los adaptadores son patrones de diseño donde se puede comunicar con otra aplicacion en un dispositivo externo
+API Gateway enrutador de aplicaciones y endpoints
+SERVERLESS no tienes que administrar serviores

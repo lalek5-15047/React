@@ -1,0 +1,51 @@
+GitHub y Git
+Git es un sistema de control de versiones y fue desarrollado para gestionar el nucleo del sistema operativo de linux permite almacenar repositorios y pryectos, facilita colavoracion con tros desarrolladores
+En los 70,80,90 el software er mas pequeño los equipos eran reducidos y el control de cambios era manual y los programadores guardaban archivos como "proyecto_final"
+
+CVS Y SVN
+Concurrent version system que permite la colavoracion y luego se crea SUVERSION pero ambos programas eran sistemas centralizados
+Linux(1991) se volvio en un proyecto enorme CVS/SVN eran tn lentos para miles de cambios en 2002 se empezo a usar BitKeeper y  en 2005 dejo de ser gratuito
+Nace GIT 2005
+Linus Torvalds crea Git que fue un objetivo rapido, seguro y distribuido y donde cada desarrollador tiene una copía del proyecto a trabajar ,
+git revoluciono porque guardaba instantaneamente el proyecto completamente
+GitHub fue fundado por Tom preston-Werner, Chris Wanstrath, PJ Hyett y  Scott Chacon, su on¿bjetivo era crear una plataforma web que iciera Git mas facil de usar, GitHub combino control de versiones
+
+Git=Herramienta local deversiones
+GitHub=Plataforma oline para compartir 
+Es un repositorio que es el espacio donde vid¿ve el proyecto que contiene archivos y el historial
+Commit registro cambios del proyecto, guarda una version del proyecto
+Los branches es una linea alternativa de trbajo que permite desarrollar funciones sin afectr la principal
+Merge y pull request
+Pullrequest revisa cam,bios antes de unirlos y evita errores y mejora el trabajo de equipo
+push/pull
+sirven para sincronizar tus proyectos desde tu compi¿utadora a GitHub
+push=subir cambios a GitHub
+pull=bajar cambios de GitHub
+
+Clone/Fork
+Clone=copia local en tu pc
+Fork=Copia en tu cuenta GitHub 
+Muy usado en codigo abierto
+
+Guarda el historial del proyecto permite comparar versiones
+GitHub en vs code
+Vs code integra Git y GitHub
+permite commits,push,pull sin salir del editor y hace el trabajo mas facil y profesional
+Fluo de trabajo real= clonar repositorio,editar archivos,commit,push,pull para actualizar
+
+Trabajos y conflictos en GitHub
+Aunqeu cualquiera pueda modificarlo habra un conflicot de versiones si dos o mas programadores trabajan en la misma rama 
+Algunas herramientas extra son 
+Readme:presentacion del proyecto
+Issues:tareas y errores
+Actions: Automatizacion (CI/CD)
+GitHub en apps moviles es oficial desde 2020 sirve para revisar Issues y PRs mantiene el proyecto activo desde el telefono
+
+Actividad
+Crear una cuenta en GitHub
+Trabajar con GitHub:creando unrepositorio y subiendo informacion al repositorio manejando diferentes actualizaciones para el control de versiones
+Utilizar Git:
+Instalar Git
+Crear una carpeta a traves de la consola de comando o el exlorador de windows
+Establecer comunicacion con GitHub
+Subir informacion a travez de comandos en la consola, modificar informacion y traer informacion 

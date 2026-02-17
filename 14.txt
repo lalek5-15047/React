@@ -1,0 +1,4 @@
+Se basan en como se estructura el rpograma
+Monolitos:necesitan de todos para funcioar
+
+Como me voy a comunicar a traves de esos micro servicios
